@@ -1,5 +1,7 @@
 # Contest Radar
 
+> **Retired on 24 December 2026.** The live demo, feed and paid API are offline, so the links below no longer load. This repository stays up as the record of the project, a winner in Celo's Agents on Open Rails hackathon.
+
 | | |
 |---|---|
 | **Live** | https://contest-radar-celo.vercel.app · proof page for judges: [`/judges`](https://contest-radar-celo.vercel.app/judges) (same table in [`JUDGES.md`](JUDGES.md)) |
